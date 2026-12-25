@@ -8,5 +8,6 @@
   "last_update_unix": 1794071230,
   "url": "https://github.com/nilovelez/glotpress-stats",
   "status_url": "https://raw.githubusercontent.com/nilovelez/glotpress-stats/master/guppy/STATUS.md",
-  "icon": null
+  "icon": null,
+  "type": "wordpress-plugin"
 }
